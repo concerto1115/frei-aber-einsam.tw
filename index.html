@@ -1,357 +1,104 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
-   <head>
-      <meta charset="UTF-8">
-
-      <!-- 設置網站 Icon -->
-      <link rel="icon" type="image/png" href="icon.png">
-
-      <meta name="robots" content="index, follow">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
-      
-      <meta name="description" content="劉軒朗的部落格">
-      <meta name="keywords" content="劉軒朗, frei aber einsam, F-A-E, 音樂, 管樂, 單簧管, 豎笛, Clarinet, 國立高雄科技大學, 高科大, 高第一,
-      orchestra, 桃園, 高雄, 自由, 孤獨">
-
-      <title>劉軒朗-自由但孤獨</title>
-
-      <link rel="alternate" media="only screen and (max-width: 640px)" href="https://www.frei-aber-einsam.tw/mobile.html">
-    
-      <script>
-        // 檢測是否為行動裝置
-        if (window.innerWidth <= 768 || /Mobi|Android|iPhone/i.test(navigator.userAgent)) {
-            // 如果當前不是行動版網站，導向行動版
-            if (!window.location.href.includes("www.frei-aber-einsam.tw/mobile.html")) {
-                window.location.href = "https://www.frei-aber-einsam.tw/mobile.html";
-            }
-        } else {
-            // 如果當前不是電腦版網站，導向電腦版
-            if (!window.location.href.includes("www.frei-aber-einsam.tw/index.html")) {
-                window.location.href = "https://www.frei-aber-einsam.tw/index.html";
-            }
-        }
-    </script>
-
-      <style>
-
-        @import url("https://fonts.googleapis.com/css?family=Noto+Serif+TC");
-         
-         /* 定義載入動畫 */
-         @keyframes fadeIn {
-         from {
-            opacity: 0;
-            transform: translateX(50px);
-         }
-         to {
-            opacity: 1;
-            transform: translateX(0);
-         }
-         }
-
-         body {
-            position: relative;
-            text-align: right;
-            color: #ffffff;  /* 文字顏色設為白色 */
-            background-image: url('back.jpg'); /* 替換 'back.jpg' 為背景圖片的檔案名稱 */
-            background-size: cover; /* 將背景圖片擴展至覆蓋整個畫面 */
-            background-attachment: fixed; /* 固定背景 */
-            background-position: center; /* 置中背景圖片 */
-            font-family: 'Noto Serif TC';
-            font-size: 125%;
-            animation: fadeIn 1s ease-out;
-         }
-
-         hr{
-            border: none;
-            background-color: transparent;
-            height: 1px;
-         }
-
-         .left {
-            text-align: left;
-         }
-        .center {
-            text-align: center;
-         }
-        .right {
-            text-align: right;
-         }
-        .justify {
-            text-align: justify;
-         }
-
-         /* 半透明灰色覆蓋層 */
-         body::before {
-            content: "";
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background-color: rgba(57, 55, 55, 0.5); /* 灰色，透明度 50% */
-            z-index: 0; /* 設置覆蓋層在背景圖片上但在文本內容下 */
-         }
-      
-         /* Center block-level elements */
-         div, ul, ol {
-            display: inline-block;
-            text-align: left;
-            margin: 0 auto;
-            position: relative;
-            z-index: 1; /* 確保內容顯示在覆蓋層之上 */
-         }
-
-         div:not(:nth-of-type(-n+4)) {
-            width: 750px;
-            right: 20px;
-        }
-      
-         /* Styling for images */
-         img {
-            box-shadow: 5px 5px 15px rgba(0, 0, 0, 0.5);
-            border: 2px solid #ffffff; /* 白色 */
-            border-radius: 10px;
-            position: relative;
-            z-index: 1;
-         }
-      
-         h1, h2, h3, b, a, p, li {
-            text-shadow: 1px 1px 2px rgba(149, 147, 147, 0.6); /* 陰影效果 */
-            position: relative;
-            z-index: 1;
-         }
-
-         .NKUST{
-            box-shadow: 0px 0px 0px rgba(0, 0, 0, 0.5);
-            border: 0px solid #ffffff;
-            border-radius: 0px;
-         }
-      </style>
-   </head>
-   
-   <body>
-
-<!-- 網頁上方的區塊 -->
-<div style="width: 100%; background-color: #ffffff; padding: 15px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #d8c280; position: fixed; top: 0; left: 0; z-index: 1000; box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); overflow: hidden;">
-    <!-- 「Frei aber einsam」文字區 -->
-    <style>
-        @import url("https://fonts.googleapis.com/css?family=Monsieur+La+Doulaise");
-    </style>
-    <a href="https://www.frei-aber-einsam.tw/" style="font-family: Monsieur La Doulaise; font-size: 27px; white-space: nowrap; font-weight: bold; color: #000000; text-decoration: none; display: flex; align-items: center; margin-right: 15px;">
-        &nbsp;&nbsp;Frei aber einsam
-    </a>
-
-    <!-- 導覽選單 -->
-    <div style="display: flex; justify-content: flex-end; align-items: center; white-space: nowrap; flex-grow: 1; padding: 0; margin: 0; overflow-x: auto;">
-        <a href="https://www.frei-aber-einsam.tw/" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            首頁
-        </a>
-        <a href="https://www.frei-aber-einsam.tw/about.html" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            關於我
-        </a>
-        <a href="https://www.frei-aber-einsam.tw/contact.html" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            聯絡
-        </a>
-        <a href="https://www.frei-aber-einsam.tw/events.html" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            活動
-        </a>
-        <a href="https://www.frei-aber-einsam.tw/portfolio.html" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            作品集
-        </a>
-        <a href="https://www.frei-aber-einsam.tw/guide.html" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            教學手冊
-        </a>
-        <a href="https://www.frei-aber-einsam.tw/memes.html" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            迷因
-        </a>
-        <a href="https://www.frei-aber-einsam.tw/i.html" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            網站索引
-        </a>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    </div>
-</div>
-      
-    <div style="width: 405px; background-color: #f9f9f9; padding: 20px; border-radius: 10px; border: 2px solid #d8d8d8; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); position: fixed; top: 100px; left: 20px; display: flex;">
-        <!-- 左側圖片 -->
-        <img src="psn.png" alt="個人照" style="width: 150px; height: 200px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin-right: 20px;">
-        
-        <!-- 右側文字 -->
-        <div style="text-align: left; flex: 1;">
-            <h1 style="font-size: 25px; color: #003a6c; margin-bottom: 10px;">
-                <mark style="background-color: #ffd700; color: black; padding: 5px 10px; border-radius: 5px;">劉軒朗</mark>
-            </h1><hr style="background-color: gray;">
-            <h2 style="font-size: 15px; color: #333;">
-                <mark style="background-color: #ffd90000; color: black; padding: 5px 10px; border-radius: 5px;">國立高雄科技大學</mark>
-            </h2>
-            <h2 style="font-size: 15px; color: #333;">
-                <mark style="background-color: #ffd90000; color: black; padding: 5px 10px; border-radius: 5px;">電腦與通訊工程系</mark>
-            </h2>
-            <a href="https://www.nkust.edu.tw/index.php">
-                <img src="NKUST2.png" alt="校徽" align="right" class="NKUST" style="width: 66px; height: 66px;">
-            </a>
-        </div>
-    </div>
-      
-<div style="width: 445px; background-color: #f9f9f9; border-radius: 10px; border: 2px solid #d8d8d8; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin: 20px auto; text-align: left; position: fixed; top: 351px;left: 20px;">
-
-    <br><br><br><br><br><br><br><br><br>
-</div>
-
-<!-- 輪播區塊 -->
-<div style="width: 405px; background-color: #f9f9f900; overflow: hidden; padding: 20px; border-radius: 10px; border: 2px solid #d8d8d800; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin: 20px auto; text-align: left; position: fixed; top: 351px; left: 20px;">
-    <!-- 輪播容器 -->
-    <div id="carousel" style="display: flex; animation: slide 10s linear infinite;">
-        <img src="20241223_1.jpg" alt="圖片 1" style="height: 225px; flex-shrink: 0;">
-        <img src="20241223_2.jpg" alt="圖片 2" style="height: 225px; flex-shrink: 0;">
-        <img src="20241223_3.jpg" alt="圖片 3" style="height: 225px; flex-shrink: 0;">
-        <img src="concert3.jpg" alt="圖片 4" style="height: 225px; flex-shrink: 0;">
-        <img src="concert2.jpg" alt="圖片 5" style="height: 225px; flex-shrink: 0;">
-        <img src="concert1.jpg" alt="圖片 5" style="height: 225px; flex-shrink: 0;">
-        <img src="20241223_1.jpg" alt="圖片 1" style="height: 225px; flex-shrink: 0;">
-    </div>
-</div>
-
-<!-- CSS 動畫 -->
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<meta name="description" content="劉軒朗的部落格">
+<meta name="keywords" content="劉軒朗, frei aber einsam, F-A-E, 音樂, 管樂, 單簧管, 豎笛, Clarinet,  orchestra, 桃園, 高雄, 自由, 孤獨">
+<title>劉軒朗-自由但孤獨</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
 <style>
-    @keyframes slide {   
-        0% { transform: translateX(0); }
-        100% { transform: translateX(-1150px); }  
-    }
-
-    /* 確保圖片從左對齊 */
-    #carousel {
-        width: calc(300px * 6); /* 圖片數量（含複製）乘以寬度 */
-        justify-content: flex-start; /* 左對齊 */
-    }
+:root{--blue:#003a6c;--gold:#d8a92c;--bg:#eceef1;--card:#fff;--text:#222;--muted:#666}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Noto Serif TC',serif;line-height:1.8}
+a{color:var(--blue);text-decoration:none}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:2px solid var(--gold);display:flex;gap:18px;align-items:center;padding:8px 20px;overflow-x:auto;white-space:nowrap}
+nav .logo{font:27px 'Monsieur La Doulaise',cursive;color:#000;margin-right:auto}
+.wrap{max-width:680px;margin:0 auto;padding:16px}
+.card{background:var(--card);border-radius:14px;padding:18px;margin-bottom:16px;border:1px solid #dde0e4}
+.profile{padding:0;overflow:hidden}
+.cover{height:220px;background:url('back.jpg') center/cover}
+.info{padding:0 18px 18px}
+.avatar{width:128px;height:128px;object-fit:cover;border-radius:50%;border:4px solid #fff;margin-top:-64px}
+h1{margin:4px 0 0;font-size:28px;color:var(--blue)}
+.info p{margin:4px 0}
+.muted{color:var(--muted);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{font:inherit;font-size:14px;border:1px solid #cfd4da;background:#fff;color:var(--text);border-radius:999px;padding:5px 16px;cursor:pointer}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn[aria-pressed="true"]{background:#fff4d1;border-color:var(--gold);font-weight:700}
+h3{font-size:14px;color:var(--muted);margin:10px 0 4px}
+h2{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.chips span{background:#f1f3f6;border-radius:999px;padding:2px 12px;font-size:15px}
+footer{text-align:center;padding:10px}
 </style>
-        <br><br><br>
+</head>
+<body>
+<nav>
+  <a class="logo" href="index.html">Frei aber einsam</a>
+  <a href="index.html">首頁</a><a href="about.html">關於我</a><a href="contact.html">聯絡</a>
+  <a href="events.html">活動</a><a href="portfolio.html">作品集</a><a href="guide.html">教學手冊</a>
+  <a href="memes.html">迷因</a><a href="i.html">網站索引</a>
+</nav>
 
-        <style>@import url("https://fonts.googleapis.com/css?family=Indie+Flower");</style>
-        <h1 style="font-family: Indie Flower; font-size: 70px; right: 50px;">Posts</h1>
-  
-      <hr>  
-        
-        <div style="background-color: #ffffff; padding: 20px; border: 1px solid #e0e0e0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin: 20px auto; max-width: 800px; border-radius: 10px;">
-            <!-- 貼文標題 -->
-            <h2 style="font-size: 24px; color: #003a6c; margin-bottom: 15px; text-align: left;">
-                [感想]2024台灣國際單簧管藝術節—王者回歸
-            </h2>
-        
-            <!-- 貼文日期與作者資訊 -->
-            <p style="font-size: 14px; color: #777; margin-bottom: 20px;">
-                發表日期：2024-12-23&nbsp;&nbsp;|&nbsp;&nbsp;作者：劉軒朗
-            </p>
-        
-            <!-- 海報圖片 -->
-            <img src="nicolas.png" alt="海報" style="width: 100%; height: auto; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-            <hr style="background-color: gray;">
-  
-            <!-- 內文 -->
-            <p style="font-size: 16px; color: #333; line-height: 1.8; margin-bottom: 20px; text-align: left;">
-                不用說，真的大滿足。<br><br>
-  
-                Nicolas老師的音色又厚又亮，現場也有許多聽過和沒聽過的老師。<br>
-                然而，聽完整場音樂會，我在思考，要不要繼續待在社團。<br>
-                在社團，為了整體的和諧，練習這種結實音色的機會，可以說是幾乎沒有。<br>
-                想了想，還是半年後再做決定。<br>
-            </p>
-  
-            <hr style="background-color: gray;">
-            <br>
-        
-            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 20px;">
-                <img src="20241223_1.jpg" alt="照片1" style="width: 100%; height: auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-            </div>
-  
-            <p style="font-size: 16px; color: #333; line-height: 1.8; margin-bottom: 20px; text-align: left;">
-              本人真的很高
-          </p>
-  
-          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 20px;">
-              <img src="20241223_2.jpg" alt="照片2" style="width: 100%; height: auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-          </div>
-          
-          <hr style="background-color: gray;">
-          <br>
-          <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 20px;">
-              <img src="20241223_3.jpg" alt="照片3" style="width: 100%; height: auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-          </div>
-          <p style="font-size: 16px; color: #333; line-height: 1.8; margin-bottom: 20px; text-align: left;">
-              很多聽過和沒聽過的老師<br>
-          </p>
-        
-        </div>
-  
-      <hr>
-        
-        <div style="background-color: #ffffff; padding: 20px; border: 1px solid #e0e0e0; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); margin: 20px auto; max-width: 800px; border-radius: 10px;">
-            <!-- 貼文標題 -->
-            <h2 style="font-size: 24px; color: #003a6c; margin-bottom: 15px; text-align: left;">
-                《星月下的祈禱》管樂期末音樂會
-            </h2>
-        
-            <!-- 貼文日期與作者資訊 -->
-            <p style="font-size: 14px; color: #777; margin-bottom: 20px;">
-                發表日期：2024-12-23&nbsp;&nbsp;|&nbsp;&nbsp;作者：劉軒朗
-            </p>
-        
-            <!-- 海報圖片 -->
-            <img src="cct.jpg" alt="海報" style="width: 100%; height: auto; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-            <hr style="background-color: gray;">
+<main class="wrap">
+  <header class="card profile">
+    <div class="cover"></div>
+    <div class="info">
+      <img class="avatar" src="psn.png" alt="阿朗的個人照">
+      <h1>阿朗</h1>
+      <p>— Frei aber froh</p>
+      <p class="muted">天蠍｜雙<br>年齡：大學生<br>樂器：單簧管 = 豎笛 = Clarinet</p>
+      <div class="row">
+        <a class="btn main" href="https://www.threads.com/@frei_aber_einsam.tw" target="_blank" rel="noopener">Threads 音樂帳號</a>
+        <a class="btn" href="contact.html">傳訊息給我</a>
+        <button class="btn" id="share">分享首頁</button>
+      </div>
+    </div>
+  </header>
 
-            <!-- 內文 -->
-            <p style="font-size: 16px; color: #333; line-height: 1.8; margin-bottom: 20px; text-align: left;">
-                我們的期末音樂會——<strong>《星月下的祈禱》</strong>於昨晚完美落幕！這是一場充滿感動與熱情的音樂之夜，感謝所有參與的夥伴以及觀眾朋友。特別是每位管樂社成員，大家的努力讓整個演出更加精彩。
-            </p>
-        
-            <!-- 演出照片 -->
-            <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 20px;">
-                <img src="concert1.jpg" alt="演出照片1" style="width: 48%; height: auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-                <img src="concert2.jpg" alt="演出照片2" style="width: 48%; height: auto; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-            </div>
-        
-            <!-- 致謝段落 -->
-            <p style="font-size: 16px; color: #333; line-height: 1.8; margin-bottom: 20px; text-align: left;">
-                特別感謝每一位來到現場的聽眾，您的掌聲與支持對我們意義重大！我們會持續努力，創造更多美好的音樂回憶。
-            </p>
-        
-            <!-- 感謝照片 -->
-            <img src="concert3.jpg" alt="演出照片3" style="width: 100%; height: auto; border-radius: 10px; margin-bottom: 20px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);">
-        
-        </div>
+  <section class="card">
+    <h2>同坑歡迎直戳</h2>
+    <p class="chips"><span>Vtuber</span><span>古典音樂</span><span>管樂</span><span>攝影</span><span>台灣史</span></p>
+  </section>
 
-        <hr>
+  <section class="card">
+    <h2>我推・Vtuber</h2>
+    <h3>主推</h3><p class="chips"><span>煌</span><span>香菜</span></p><h3>子午</h3><p class="chips"><span>煦</span><span>玥</span><span>祈</span><span>朔</span><span>実</span><span>朧</span></p><h3>春魚</h3><p class="chips"><span>厄倫蒂兒</span><span>埃穆亞</span><span>歐林洛瓦</span><span>露恰</span></p><h3>預見</h3><p class="chips"><span>崎塔</span><span>鯨諾</span></p><h3>個人勢</h3><p class="chips"><span>蕾可</span></p><h3>已畢業</h3><p class="chips"><span>響</span><span>汐</span><span>15號</span><span>平平子</span></p>
+  </section>
 
-      <footer style="background-color: #fc570400; color: rgb(255, 255, 255); text-align: center; padding: 10px; font-size: 17px;">
-         <p>Copyright©&nbsp;劉軒朗<br>（如網頁顯示不全，請自行調整縮放比例）</p>
-      </footer>
+  <section class="card">
+    <h2>我推・歌手</h2>
+    <p class="chips"><span>Michael Jackson</span><span>鹿乃</span></p>
+  </section>
 
-<!-- 返回頁首按鈕 -->
-<button id="backToTop" style="position: fixed; bottom: 20px; right: 20px; padding: 10px 15px; background-color: #df8510; color: white; font-size: 16px; border: none; border-radius: 50px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); cursor: pointer; display: none; transition: all 0.3s; z-index: 9999;">
-    <b>↑ 返回頁首</b>
-  </button>
-  
-  <script>
-     // 獲取按鈕
-     const backToTopButton = document.getElementById("backToTop");
-  
-     // 監聽滾動事件，顯示或隱藏按鈕
-     window.addEventListener("scroll", () => {
-         if (window.scrollY > 300) {
-             backToTopButton.style.display = "block";
-         } else {
-             backToTopButton.style.display = "none";
-         }
-     });
-  
-     // 點擊按鈕滾動至頁首
-     backToTopButton.addEventListener("click", () => {
-         window.scrollTo({
-             top: 0,
-             behavior: "smooth"
-         });
-     });
-  </script>
-  
-   </body>
+  <section class="card">
+    <h2>我推・作曲家</h2>
+    <h3>主推</h3><p class="chips"><span>布拉姆斯</span><span>馬勒</span><span>貝多芬</span><span>柴可夫斯基</span></p><h3>副推</h3><p class="chips"><span>莫札特</span><span>葛利格</span><span>拉威爾</span><span>德布西</span><span>華格納</span><span>理察史特勞斯</span><span>林姆斯基高沙可夫</span><span>巴赫</span><span>蕭邦</span></p>
+  </section>
+
+  <section class="card">
+    <h2>我推・演奏家與指揮家</h2>
+    <h3>單簧管</h3><p class="chips"><span>Leister</span><span>S. Meyer</span><span>P. Meyer</span><span>Baldeyrou</span></p><h3>小提琴</h3><p class="chips"><span>Oistrakh</span><span>Heifetz</span><span>Grumiaux</span><span>Mutter</span><span>Dumay</span><span>Milstein</span></p><h3>鋼琴</h3><p class="chips"><span>Rubinstein</span><span>Horowitz</span><span>Arrau</span><span>Michelangeli</span><span>Richter</span></p><h3>雙簧管</h3><p class="chips"><span>Schellenberger</span></p><h3>指揮家</h3><p class="chips"><span>Karajan</span><span>Abbado</span><span>Kleiber</span><span>Giulini</span></p>
+  </section>
+  <footer class="muted">Copyright© 劉軒朗</footer>
+</main>
+
+<script>
+document.getElementById("share").onclick = async e => {
+  const btn = e.currentTarget, url = location.href.split("#")[0];
+  try {
+    if (navigator.share) await navigator.share({ title: document.title, url });
+    else {
+      await navigator.clipboard.writeText(url);
+      btn.textContent = "已複製連結";
+      setTimeout(() => btn.textContent = "分享首頁", 1500);
+    }
+  } catch (err) {}
+};
+</script>
+</body>
 </html>
