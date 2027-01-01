@@ -6,7 +6,7 @@
 <meta name="robots" content="index, follow">
 <meta name="description" content="劉軒朗的部落格">
 <meta name="keywords" content="劉軒朗, frei aber einsam, F-A-E, 音樂, 管樂, 單簧管, 豎笛, Clarinet,  orchestra, 桃園, 高雄, 自由, 孤獨">
-<title>阿朗-聯絡</title>
+<title>聯絡我｜阿朗</title>
 <link rel="icon" type="image/png" href="icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
 <style>
@@ -50,7 +50,7 @@ nav .logo{-webkit-text-stroke:.5px #000}
 @keyframes line{from{transform:scaleX(0)}}
 @keyframes rise{from{opacity:0;transform:translateY(24px)}}
 @keyframes bye{to{opacity:0;visibility:hidden}}
-main>*{animation:rise .6s both}
+main>*{animation:rise .6s .8s both}
 @media (prefers-reduced-motion:reduce){main>*{animation:none}}
 .list{list-style:none;padding:0;margin:0}
 .list li{margin:10px 0}
@@ -59,15 +59,40 @@ input,textarea{width:100%;font:inherit;padding:10px;margin-top:4px;border:1px so
 form .btn{margin-top:14px;padding:8px 28px}
 body{background:#1b2a4a}
 body::before{display:none}
+/* 載入動畫 */
+#loader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;background:#1b2a4a;color:#fff;transition:opacity .4s,visibility .4s;animation:giveup 0s 5s forwards}
+#loader.done{opacity:0;visibility:hidden}
+#loader div{display:flex;gap:18px;font-size:48px;color:#d8a92c}
+#loader span{animation:hop .9s ease-in-out infinite}
+#loader span:nth-child(2){animation-delay:.15s}
+#loader span:nth-child(3){animation-delay:.3s}
+@keyframes hop{50%{transform:translateY(-18px)}}
+@keyframes giveup{to{visibility:hidden}}
+@media (prefers-reduced-motion:reduce){#loader{display:none}}
+h1.contact-title{display:block;text-align:center;margin:18px 0 24px;font:italic 700 clamp(42px,11vw,72px)/1.2 'Playfair Display',Georgia,serif;letter-spacing:.02em;color:#e9c66b}
+h1.contact-title::after{content:'';display:block;width:90px;height:2px;margin:10px auto 0;background:#e9c66b}
 </style>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
 </head>
 <body>
+<div id="loader" role="status"><div aria-hidden="true"><span>♪</span><span>♫</span><span>♩</span></div><p>載入中…</p></div>
+<noscript><style>#loader{display:none}</style></noscript>
+<script>
+// 頁面載入完成後淡出；至少顯示 0.8 秒，最久 4 秒
+(function () {
+  var start = Date.now(), el = document.getElementById("loader");
+  function done() { el.classList.add("done"); }
+  window.addEventListener("load", function () { setTimeout(done, Math.max(0, 800 - (Date.now() - start))); });
+  setTimeout(done, 4000);
+})();
+</script>
 <nav>
   <a class="logo" href="index.html">Frei aber einsam</a>
   <a href="index.html">首頁</a><a href="contact.html">聯絡我</a><a href="posts.html">精選貼文</a>
 </nav>
 
 <main class="wrap">
+  <h1 class="contact-title">Contact Me</h1>
   <section class="card">
     <h1>社群</h1>
     <ul class="list">

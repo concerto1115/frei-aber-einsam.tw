@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="index, follow">
-<meta name="description" content="劉軒朗的部落格">
+<meta name="description" content="阿朗個人網站">
 <meta name="keywords" content="劉軒朗, frei aber einsam, F-A-E, 音樂, 管樂, 單簧管, 豎笛, Clarinet,  orchestra, 桃園, 高雄, 自由, 孤獨">
-<title>自由但孤獨</title>
+<title>自由但孤獨｜阿朗</title>
 <link rel="icon" type="image/png" href="icon.png">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
 <style>
@@ -59,6 +59,13 @@ main>:nth-child(1){--d:2.2s}main>:nth-child(2){--d:2.35s}main>:nth-child(3){--d:
 .seen #intro{display:none}
 .seen main>*{animation-delay:0s}
 @media (prefers-reduced-motion:reduce){#intro{display:none}main>*{animation:none}}
+/* Q 彈按鈕 */
+.chips a{display:inline-block;-webkit-tap-highlight-color:transparent}
+.chips a>span{display:inline-block;transition:transform .15s}
+.chips a:hover>span,.chips a:focus-visible>span{animation:jelly .7s}
+.chips a:active>span{animation:none;transform:scale(1.14,.82)}
+@keyframes jelly{0%,100%{transform:scale(1)}20%{transform:scale(1.18,.82)}40%{transform:scale(.88,1.12)}60%{transform:scale(1.07,.94)}80%{transform:scale(.97,1.03)}}
+@media (prefers-reduced-motion:reduce){.chips a>span{animation:none!important;transition:none}}
 </style>
 <script>
 // 同一次瀏覽只播放一次開場
