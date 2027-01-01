@@ -104,8 +104,23 @@ main section.card:has(.socials) h1,main section.card:has(.socials) h2{color:#e9c
 .socials .social.music span{color:#e9c66b}
 .socials .social.ig{background:transparent;border:1.5px solid #cfd4da;color:#fff}
 .socials .social{align-items:flex-start;text-align:left;border-radius:8px;padding:8px 14px}
+/* 社群區塊褪色 */
+main section.card:has(.socials){background:#272e41;border-color:#b9ab86}
+main section.card:has(.socials) h1,main section.card:has(.socials) h2{color:#d6c79c}
+.socials .social.threads{background:#c9bc96;border-color:#c9bc96;color:#2c3040}
+.socials .social.music{border-color:#b9ab86;color:#d6c79c}
+.socials .social.music span{color:#d6c79c}
+.socials .social.ig{border-color:#a6abb8;color:#e3e4e8}
+/* 傳送訊息：社群區塊的亮色版 */
+main section.card:has(form){background:#f6f2e7;border-color:#b9ab86;color:#2c3040}
+main section.card:has(form) h1,main section.card:has(form) h2{color:#7d6a36}
+form input,form textarea{border:1.5px solid #b9ab86;border-radius:8px;background:#fffdf8}
+form input:focus,form textarea:focus{border-color:#7d6a36}
+form .btn.main{display:inline-block;width:auto;margin-top:16px;padding:8px 28px;font-size:15px;border:1.5px solid #c9bc96;border-radius:8px;background:#c9bc96;color:#2c3040}
+.socials .social,.socials .social b{font-family:'Huninn','jf-openhuninn','Yuanti TC',sans-serif}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
 </head>
 <body>
 <div id="loader" role="status"><div aria-hidden="true"><span>♪</span><span>♫</span><span>♩</span></div><p>載入中…</p></div>
@@ -151,5 +166,58 @@ main section.card:has(.socials) h1,main section.card:has(.socials) h2{color:#e9c
 
   <footer class="muted">Copyright© 劉軒朗</footer>
 </main>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="melt" x="-60%" y="-60%" width="220%" height="220%">
+  <feTurbulence type="fractalNoise" baseFrequency=".09" numOctaves="2" result="n"/>
+  <feDisplacementMap id="meltMap" in="SourceGraphic" in2="n" scale="0" xChannelSelector="R" yChannelSelector="G"/>
+</filter></svg>
+<script>
+// 點擊社群按鈕：溶解後恢復，再開啟連結
+document.querySelectorAll(".socials .social").forEach(btn => btn.addEventListener("click", e => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  e.preventDefault();
+  if (btn.dataset.busy) return;
+  btn.dataset.busy = "1";
+  const map = document.getElementById("meltMap"), start = performance.now(), total = 900;
+  btn.style.filter = "url(#melt)";
+  (function step(now) {
+    const t = Math.max(0, Math.min(1, (now - start) / total)), k = Math.sin(t * Math.PI);
+    map.setAttribute("scale", 90 * k);
+    btn.style.opacity = 1 - .95 * k * k;
+    if (t < 1) return requestAnimationFrame(step);
+    btn.style.filter = btn.style.opacity = "";
+    delete btn.dataset.busy;
+  })(start);
+  setTimeout(() => {
+    const w = window.open(btn.href, "_blank");
+    if (w) w.opener = null; else location.href = btn.href;
+  }, 700);
+}));
+</script>
+<script>
+// 按下傳送：按鈕變成小飛機飛出去，再送出表單
+(function () {
+  const form = document.querySelector("form"), btn = form.querySelector('button[type="submit"]');
+  const plane = '<svg viewBox="0 0 24 24" width="26" height="26" aria-label="傳送中" style="vertical-align:middle"><path fill="currentColor" d="M2 21L23 12 2 3v7l14 2-14 2z"/></svg>';
+  const label = btn.innerHTML;
+  form.addEventListener("submit", e => {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    e.preventDefault();
+    if (btn.disabled) return;
+    btn.disabled = true;
+    btn.innerHTML = plane;
+    btn.animate([
+      { transform: "none", opacity: 1 },
+      { transform: "translate(-12px,4px) rotate(8deg)", opacity: 1, offset: .35 },
+      { transform: "translate(320px,-160px) rotate(-22deg) scale(.6)", opacity: 0 }
+    ], { duration: 1000, easing: "ease-in", fill: "forwards" }).onfinish = () => form.submit();
+  });
+  // 從送出結果頁按「上一頁」回來時，恢復按鈕
+  window.addEventListener("pageshow", () => {
+    btn.disabled = false;
+    btn.innerHTML = label;
+    btn.getAnimations().forEach(a => a.cancel());
+  });
+})();
+</script>
 </body>
 </html>
