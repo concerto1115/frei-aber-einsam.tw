@@ -67,6 +67,11 @@ main>:nth-child(1){--d:2.2s}main>:nth-child(2){--d:2.35s}main>:nth-child(3){--d:
 @keyframes jelly{0%,100%{transform:scale(1)}20%{transform:scale(1.18,.82)}40%{transform:scale(.88,1.12)}60%{transform:scale(1.07,.94)}80%{transform:scale(.97,1.03)}}
 @media (prefers-reduced-motion:reduce){.chips a>span{animation:none!important;transition:none}}
 .profile h1{letter-spacing:.1em}
+/* 導覽列每七秒跳一次 */
+nav a[href="contact.html"],nav a[href="posts.html"]{display:inline-block;animation:navhop 7s ease-in-out infinite}
+nav a[href="posts.html"]{animation-delay:1.2s}
+@keyframes navhop{0%,84%,100%{transform:translateY(0)}88%{transform:translateY(-8px)}92%{transform:translateY(0)}95%{transform:translateY(-4px)}97%{transform:translateY(0)}}
+@media (prefers-reduced-motion:reduce){nav a{animation:none!important}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
 </head>
