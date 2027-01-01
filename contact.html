@@ -1,124 +1,95 @@
 <!DOCTYPE html>
 <html lang="zh-TW">
-    <head>
-        <meta charset="UTF-8">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<meta name="description" content="劉軒朗的部落格">
+<meta name="keywords" content="劉軒朗, frei aber einsam, F-A-E, 音樂, 管樂, 單簧管, 豎笛, Clarinet,  orchestra, 桃園, 高雄, 自由, 孤獨">
+<title>阿朗-聯絡</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#003a6c;--gold:#d8a92c;--bg:#eceef1;--card:#fff;--text:#222;--muted:#666}
+*{box-sizing:border-box}
+body{margin:0;background:url('back.jpg') center/cover fixed;color:var(--text);font-family:'Noto Serif TC',serif;line-height:1.8}
+body::before{content:"";position:fixed;inset:0;background:rgba(57,55,55,.5);z-index:-1}
+a{color:var(--blue);text-decoration:none}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:2px solid var(--gold);display:flex;gap:18px;align-items:center;padding:8px 20px;overflow-x:auto;white-space:nowrap}
+nav .logo{font:27px 'Monsieur La Doulaise',cursive;color:#000;margin-right:auto}
+.wrap{max-width:680px;margin:0 auto;padding:16px}
+.card{background:var(--card);border-radius:14px;padding:18px;margin-bottom:16px;border:1px solid #dde0e4}
+.profile{padding:0;overflow:hidden}
+.info{padding:18px}
+.avatar{width:128px;height:128px;object-fit:cover;border-radius:50%;border:4px solid #fff}
+h1{margin:4px 0 0;font-size:28px;color:#444}
+.info p{margin:4px 0}
+.muted{color:var(--muted);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{font:inherit;font-size:14px;border:1px solid #cfd4da;background:#fff;color:var(--text);border-radius:999px;padding:5px 16px;cursor:pointer}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn[aria-pressed="true"]{background:#fff4d1;border-color:var(--gold);font-weight:700}
+h3{font-size:14px;color:var(--muted);margin:10px 0 4px}
+h2{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.chips span{background:#f1f3f6;border-radius:999px;padding:2px 12px;font-size:15px}
+footer{text-align:center;padding:10px}
+footer.muted{color:#fff}
+.btn.gold{background:#b8860b;border-color:#b8860b;color:#fff;font-weight:400}
+#share{background:#fff;color:#000}
+nav a:not(.logo){color:#000;font-weight:700}
+.oshi .chips span.c0{background:#3f6594;border:1px solid #3f6594;color:#fff}
+.oshi .chips span.c1{background:#984658;border:1px solid #984658;color:#fff}
+.oshi .chips span.c2{background:#4b775f;border:1px solid #4b775f;color:#fff}
+.oshi .chips span.c3{background:#755488;border:1px solid #755488;color:#fff}
+.oshi .chips span.c4{background:#9a6632;border:1px solid #9a6632;color:#fff}
+.oshi .chips span.c5{background:#367680;border:1px solid #367680;color:#fff}
+nav .logo{-webkit-text-stroke:.5px #000}
+/* 進場動畫 */
+@keyframes write{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0)}}
+@keyframes line{from{transform:scaleX(0)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes bye{to{opacity:0;visibility:hidden}}
+main>*{animation:rise .6s both}
+@media (prefers-reduced-motion:reduce){main>*{animation:none}}
+.list{list-style:none;padding:0;margin:0}
+.list li{margin:10px 0}
+label{display:block;margin-top:12px}
+input,textarea{width:100%;font:inherit;padding:10px;margin-top:4px;border:1px solid #cfd4da;border-radius:8px}
+form .btn{margin-top:14px;padding:8px 28px}
+body{background:#1b2a4a}
+body::before{display:none}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="index.html">Frei aber einsam</a>
+  <a href="index.html">首頁</a><a href="contact.html">聯絡我</a><a href="posts.html">精選貼文</a>
+</nav>
 
-        <!-- 設置網站 Icon -->
-        <link rel="icon" type="image/png" href="icon.png">
+<main class="wrap">
+  <section class="card">
+    <h1>社群</h1>
+    <ul class="list">
+      <li>🧵 Threads：<a href="https://www.threads.com/@sharoneliu1115" target="_blank" rel="noopener">@sharoneliu1115</a></li>
+      <li>📸 IG：<a href="https://www.instagram.com/sharoneliu1115?igsh=NnAxcmZ3MTUxMG9o&utm_source=qr" target="_blank" rel="noopener">@sharoneliu1115</a></li>
+    </ul>
+  </section>
 
-        <meta name="viewport" content="width=device-width, initial-scale=0.7">
-        <title>阿朗-聯絡</title>
-        <style>
-            @import url("https://fonts.googleapis.com/css?family=Noto+Serif+TC");
-        
-            /* 定義載入動畫 */
-            @keyframes fadeIn {
-            from {
-                opacity: 0;
-                transform: translateY(10px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-            }
+  <section class="card">
+    <h2>傳送訊息</h2>
+    <form action="https://formspree.io/f/mkggwbvz" method="POST">
+      <label for="name">名稱</label>
+      <input type="text" id="name" name="name" required>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="_replyto" required>
+      <label for="message">訊息</label>
+      <textarea id="message" name="message" rows="5" required></textarea>
+      <button type="submit" class="btn main">傳送</button>
+    </form>
+  </section>
 
-            body {
-                text-align: left;
-                color: #3f1e1e;
-                font-family: 'Noto Serif TC';
-                font-size: 125%;
-                animation: fadeIn 1.5s ease-out;
-            }
-        </style>
-    </head>
-
-    <body>
-        <!-- 網頁上方的區塊 -->
-<div style="width: 100%; background-color: #ffffff; padding: 15px; display: flex; align-items: center; justify-content: space-between; border-bottom: 2px solid #d8c280; position: fixed; top: 0; left: 0; z-index: 1000; box-shadow: 0px 4px 6px rgba(0, 0, 0, 0.1); overflow: hidden;">
-    <!-- 「Frei aber einsam」文字區 -->
-    <style>
-        @import url("https://fonts.googleapis.com/css?family=Monsieur+La+Doulaise");
-    </style>
-    <a href="https://www.frei-aber-einsam.tw/" style="font-family: Monsieur La Doulaise; font-size: 27px; white-space: nowrap; font-weight: bold; color: #000000; text-decoration: none; display: flex; align-items: center; margin-right: 15px;">
-        &nbsp;&nbsp;Frei aber einsam
-    </a>
-
-    <!-- 導覽選單 -->
-    <div style="display: flex; justify-content: flex-end; align-items: center; white-space: nowrap; flex-grow: 1; padding: 0; margin: 0; overflow-x: auto;">
-        <a href="https://www.frei-aber-einsam.tw/" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            首頁
-        </a>
-        <a href="https://www.frei-aber-einsam.tw/i.html" style="font-size: 20px; color: #000000; text-decoration: none; font-weight: bold; margin-left: 15px;">
-            網站索引
-        </a>
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-    </div>
-</div>
-<br><br><br>
-
-        <h1>聯絡方式與社群帳號</h1>
-        <p style="font-size: 20px; color: #333;">
-        如需聯繫，請透過以下方式：
-        </p>
-        <ul style="text-align: left; list-style-type: none; padding: 0; font-size: 20px; line-height: 1.8;">
-            <li style="margin: 12px 0;">
-                <a href="mailto:1@frei-aber-einsam.tw" style="color: #007bff; text-decoration: none; font-weight: bold;">📧 Email: 1@frei-aber-einsam.tw</a>
-            </li>
-            <li style="margin: 12px 0;">
-                <a href="https://www.facebook.com/profile.php?id=100022971422805" target="_blank" style="color: #4267B2; text-decoration: none; font-weight: bold;">🌐 Facebook: 劉軒朗</a>
-            </li>
-            <li style="margin: 12px 0;">
-                <a href="https://www.instagram.com/sharoneliu1115?igsh=NnAxcmZ3MTUxMG9o&utm_source=qr" target="_blank" style="color: #C13584; text-decoration: none; font-weight: bold;">📸 Instagram: @sharoneliu1115</a>
-            </li>
-        </ul>
-        <br>
-        <hr>
-
-        <h2>提交表單</h2>
-<form action="https://formspree.io/f/mkggwbvz" method="POST" style="width: 100%; margin: 20px auto;">
-    <label for="name" style="font-size: 20px;">姓名：</label><br>
-    <input type="text" id="name" name="name" required style="width: 90%; padding: 10px; margin: 10px 0; font-size: 18px; border: 1px solid #ccc; border-radius: 5px;"><br>
-
-    <label for="email" style="font-size: 20px;">Email：</label><br>
-    <input type="email" id="email" name="_replyto" required style="width: 90%; padding: 10px; margin: 10px 0; font-size: 18px; border: 1px solid #ccc; border-radius: 5px;"><br>
-
-    <label for="message" style="font-size: 20px;">訊息：</label><br>
-    <textarea id="message" name="message" rows="5" required style="width: 90%; padding: 10px; margin: 10px 0; font-size: 18px; border: 1px solid #ccc; border-radius: 5px;"></textarea><br>
-
-    <button type="submit" style="background-color: #007bff; color: white; font-size: 18px; padding: 10px 15px; border: none; border-radius: 5px; cursor: pointer;">提交</button>
-</form>
-<br>
-
-        <footer style="background-color: #003a6c; color: white; text-align: left; padding: 10px; font-size: 17px; border-bottom: 5px solid #d8c280; bottom: 0px;">
-            <p>Copyright©&nbsp;劉軒朗</p>
-        </footer>
-    
-    <!-- 返回頁首按鈕 -->
-    <button id="backToTop" style="position: fixed; bottom: 20px; right: 20px; padding: 10px 15px; background-color: #df8510; color: white; font-size: 16px; border: none; border-radius: 50px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); cursor: pointer; display: none; transition: all 0.3s; z-index: 9999;">
-        <b>↑ 返回頁首</b>
-      </button>
-      
-      <script>
-         // 獲取按鈕
-         const backToTopButton = document.getElementById("backToTop");
-      
-         // 監聽滾動事件，顯示或隱藏按鈕
-         window.addEventListener("scroll", () => {
-             if (window.scrollY > 300) {
-                 backToTopButton.style.display = "block";
-             } else {
-                 backToTopButton.style.display = "none";
-             }
-         });
-      
-         // 點擊按鈕滾動至頁首
-         backToTopButton.addEventListener("click", () => {
-             window.scrollTo({
-                 top: 0,
-                 behavior: "smooth"
-             });
-         });
-      </script>
-    </body>
+  <footer class="muted">Copyright© 劉軒朗</footer>
+</main>
+</body>
 </html>
