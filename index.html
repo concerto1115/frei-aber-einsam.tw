@@ -72,6 +72,13 @@ nav a[href="contact.html"],nav a[href="posts.html"]{display:inline-block;animati
 nav a[href="posts.html"]{animation-delay:1.2s}
 @keyframes navhop{0%,84%,100%{transform:translateY(0)}88%{transform:translateY(-8px)}92%{transform:translateY(0)}95%{transform:translateY(-4px)}97%{transform:translateY(0)}}
 @media (prefers-reduced-motion:reduce){nav a{animation:none!important}}
+/* 站名每二十秒擦掉再寫出 */
+nav .logo{padding:0 4px;animation:rewrite 20s linear infinite}
+@keyframes rewrite{
+0%,85%{clip-path:inset(-20% -2% -20% -2%)}
+90%{clip-path:inset(-20% -2% -20% 102%)}
+90.1%,92%{clip-path:inset(-20% 102% -20% -2%)}
+100%{clip-path:inset(-20% -2% -20% -2%)}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
 </head>
