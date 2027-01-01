@@ -64,6 +64,12 @@ h2{margin:0}
 @media (prefers-reduced-motion:reduce){#loader{display:none}}
 h1.featured{display:block;margin:12px 0 20px;text-align:center;font:400 clamp(44px,12vw,76px)/1.2 'Chewy','Comic Sans MS',cursive;color:#fff;text-shadow:3px 3px 0 #b85a0a}
 .tabs .btn{font-family:'Huninn','jf-openhuninn','Yuanti TC',sans-serif}
+/* Q 彈按鈕 */
+.tabs .btn{-webkit-tap-highlight-color:transparent;transition:transform .15s}
+.tabs .btn:hover,.tabs .btn:focus-visible{animation:jelly .7s}
+.tabs .btn:active{animation:none;transform:scale(1.14,.82)}
+@keyframes jelly{0%,100%{transform:scale(1)}20%{transform:scale(1.18,.82)}40%{transform:scale(.88,1.12)}60%{transform:scale(1.07,.94)}80%{transform:scale(.97,1.03)}}
+@media (prefers-reduced-motion:reduce){.tabs .btn{animation:none!important;transition:none}}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
