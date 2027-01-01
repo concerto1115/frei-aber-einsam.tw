@@ -33,25 +33,17 @@ h3{font-size:14px;color:var(--muted);margin:10px 0 4px}
 h2{margin-top:0}
 .chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
 .chips span{background:#f1f3f6;border-radius:999px;padding:2px 12px;font-size:15px}
-section:not(:first-of-type) .chips span:nth-child(8n+1){background:#e3edf7;color:#003a6c;box-shadow:inset 0 0 0 1px #003a6c33}
-section:not(:first-of-type) .chips span:nth-child(8n+2){background:#fbefcd;color:#6e5200;box-shadow:inset 0 0 0 1px #6e520033}
-section:not(:first-of-type) .chips span:nth-child(8n+3){background:#f6e1e1;color:#7d2e35;box-shadow:inset 0 0 0 1px #7d2e3533}
-section:not(:first-of-type) .chips span:nth-child(8n+4){background:#e2efe4;color:#265c38;box-shadow:inset 0 0 0 1px #265c3833}
-section:not(:first-of-type) .chips span:nth-child(8n+5){background:#ece5f4;color:#4f3579;box-shadow:inset 0 0 0 1px #4f357933}
-section:not(:first-of-type) .chips span:nth-child(8n+6){background:#dcf0ef;color:#165a5c;box-shadow:inset 0 0 0 1px #165a5c33}
-section:not(:first-of-type) .chips span:nth-child(8n+7){background:#fae6d8;color:#86431a;box-shadow:inset 0 0 0 1px #86431a33}
-section:not(:first-of-type) .chips span:nth-child(8n+8){background:#eceadb;color:#55561f;box-shadow:inset 0 0 0 1px #55561f33}
-.oshi .chips span:nth-child(6n+1){background:#e5eef7;color:#003a6c}
-.oshi .chips span:nth-child(6n+2){background:#fbf0cc;color:#6e5200}
-.oshi .chips span:nth-child(6n+3){background:#f7e4e2;color:#8a3033}
-.oshi .chips span:nth-child(6n+4){background:#e4f0e6;color:#265c38}
-.oshi .chips span:nth-child(6n+5){background:#eee7f5;color:#54377a}
-.oshi .chips span:nth-child(6n+6){background:#fbe8da;color:#8a4310}
 footer{text-align:center;padding:10px}
 footer.muted{color:#fff}
 .btn.gold{background:#b8860b;border-color:#b8860b;color:#fff;font-weight:400}
 #share{background:#fff;color:#000}
 nav a:not(.logo){color:#000;font-weight:700}
+.oshi .chips span.c0{background:#3f6594;border:1px solid #3f6594;color:#fff}
+.oshi .chips span.c1{background:#984658;border:1px solid #984658;color:#fff}
+.oshi .chips span.c2{background:#4b775f;border:1px solid #4b775f;color:#fff}
+.oshi .chips span.c3{background:#755488;border:1px solid #755488;color:#fff}
+.oshi .chips span.c4{background:#9a6632;border:1px solid #9a6632;color:#fff}
+.oshi .chips span.c5{background:#367680;border:1px solid #367680;color:#fff}
 </style>
 </head>
 <body>
@@ -82,22 +74,22 @@ nav a:not(.logo){color:#000;font-weight:700}
 
   <section class="card oshi">
     <h2>我推・Vtuber</h2>
-    <h3>主推</h3><p class="chips"><span>煌</span><span>香菜</span></p><h3>子午</h3><p class="chips"><span>煦</span><span>玥</span><span>祈</span><span>朔</span><span>実</span><span>朧</span></p><h3>春魚</h3><p class="chips"><span>厄倫蒂兒</span><span>埃穆亞</span><span>歐林洛瓦</span><span>露恰</span></p><h3>預見</h3><p class="chips"><span>崎塔</span><span>鯨諾</span></p><h3>個人勢</h3><p class="chips"><span>蕾可</span></p><h3>已畢業</h3><p class="chips"><span>響</span><span>汐</span><span>15號</span><span>平平子</span></p>
+    <h3>主推</h3><p class="chips"><span class="c0">煌</span><span class="c1">香菜</span></p><h3>子午</h3><p class="chips"><span class="c2">煦</span><span class="c3">玥</span><span class="c4">祈</span><span class="c5">朔</span><span class="c0">実</span><span class="c1">朧</span></p><h3>春魚</h3><p class="chips"><span class="c2">厄倫蒂兒</span><span class="c3">埃穆亞</span><span class="c4">歐林洛瓦</span><span class="c5">露恰</span></p><h3>預見</h3><p class="chips"><span class="c0">崎塔</span><span class="c1">鯨諾</span></p><h3>個人勢</h3><p class="chips"><span class="c2">蕾可</span></p><h3>已畢業</h3><p class="chips"><span class="c3">響</span><span class="c4">汐</span><span class="c5">15號</span><span class="c0">平平子</span></p>
   </section>
 
   <section class="card oshi">
     <h2>我推・歌手</h2>
-    <p class="chips"><span>Michael Jackson</span><span>鹿乃</span></p>
+    <p class="chips"><span class="c1">Michael Jackson</span><span class="c2">鹿乃</span></p>
   </section>
 
   <section class="card oshi">
     <h2>我推・作曲家</h2>
-    <h3>主推</h3><p class="chips"><span>布拉姆斯</span><span>馬勒</span><span>貝多芬</span><span>柴可夫斯基</span></p><h3>副推</h3><p class="chips"><span>莫札特</span><span>葛利格</span><span>拉威爾</span><span>德布西</span><span>華格納</span><span>理察史特勞斯</span><span>林姆斯基高沙可夫</span><span>巴赫</span><span>蕭邦</span></p>
+    <h3>主推</h3><p class="chips"><span class="c3">Brahms</span><span class="c4">Mahler</span><span class="c5">Beethoven</span><span class="c0">Tchaikovsky</span></p><h3>副推</h3><p class="chips"><span class="c1">Mozart</span><span class="c2">Grieg</span><span class="c3">Ravel</span><span class="c4">Debussy</span><span class="c5">Wagner</span><span class="c0">R. Strauss</span><span class="c1">Rimsky-Korsakov</span><span class="c2">Bach</span><span class="c3">Chopin</span></p>
   </section>
 
   <section class="card oshi">
     <h2>我推・演奏家與指揮家</h2>
-    <h3>單簧管</h3><p class="chips"><span>Leister</span><span>S. Meyer</span><span>P. Meyer</span><span>Baldeyrou</span></p><h3>小提琴</h3><p class="chips"><span>Oistrakh</span><span>Heifetz</span><span>Grumiaux</span><span>Mutter</span><span>Dumay</span><span>Milstein</span></p><h3>鋼琴</h3><p class="chips"><span>Rubinstein</span><span>Horowitz</span><span>Arrau</span><span>Michelangeli</span><span>Richter</span></p><h3>雙簧管</h3><p class="chips"><span>Schellenberger</span></p><h3>指揮家</h3><p class="chips"><span>Karajan</span><span>Abbado</span><span>Kleiber</span><span>Giulini</span></p>
+    <h3>單簧管</h3><p class="chips"><span class="c4">Leister</span><span class="c5">S. Meyer</span><span class="c0">P. Meyer</span><span class="c1">Baldeyrou</span></p><h3>小提琴</h3><p class="chips"><span class="c2">Oistrakh</span><span class="c3">Heifetz</span><span class="c4">Grumiaux</span><span class="c5">Mutter</span><span class="c0">Dumay</span><span class="c1">Milstein</span></p><h3>鋼琴</h3><p class="chips"><span class="c2">Rubinstein</span><span class="c3">Horowitz</span><span class="c4">Arrau</span><span class="c5">Michelangeli</span><span class="c0">Richter</span></p><h3>雙簧管</h3><p class="chips"><span class="c1">Schellenberger</span></p><h3>指揮家</h3><p class="chips"><span class="c2">Karajan</span><span class="c3">Abbado</span><span class="c4">Kleiber</span><span class="c5">Giulini</span></p>
   </section>
   <footer class="muted">Copyright© 劉軒朗</footer>
 </main>
