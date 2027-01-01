@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="index, follow">
+<meta name="description" content="劉軒朗的部落格">
+<meta name="keywords" content="劉軒朗, frei aber einsam, F-A-E, 音樂, 管樂, 單簧管, 豎笛, Clarinet,  orchestra, 桃園, 高雄, 自由, 孤獨">
+<title>精選貼文｜劉軒朗</title>
+<link rel="icon" type="image/png" href="icon.png">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Monsieur+La+Doulaise&display=swap" rel="stylesheet">
+<style>
+:root{--blue:#003a6c;--gold:#d8a92c;--bg:#eceef1;--card:#fff;--text:#222;--muted:#666}
+*{box-sizing:border-box}
+body{margin:0;background:url('back.jpg') center/cover fixed;color:var(--text);font-family:'Noto Serif TC',serif;line-height:1.8}
+body::before{content:"";position:fixed;inset:0;background:rgba(57,55,55,.5);z-index:-1}
+a{color:var(--blue);text-decoration:none}
+nav{position:sticky;top:0;z-index:10;background:#fff;border-bottom:2px solid var(--gold);display:flex;gap:18px;align-items:center;padding:8px 20px;overflow-x:auto;white-space:nowrap}
+nav .logo{font:27px 'Monsieur La Doulaise',cursive;color:#000;margin-right:auto}
+.wrap{max-width:680px;margin:0 auto;padding:16px}
+.card{background:var(--card);border-radius:14px;padding:18px;margin-bottom:16px;border:1px solid #dde0e4}
+.profile{padding:0;overflow:hidden}
+.info{padding:18px}
+.avatar{width:128px;height:128px;object-fit:cover;border-radius:50%;border:4px solid #fff}
+h1{margin:4px 0 0;font-size:28px;color:#444}
+.info p{margin:4px 0}
+.muted{color:var(--muted);font-size:14px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.btn{font:inherit;font-size:14px;border:1px solid #cfd4da;background:#fff;color:var(--text);border-radius:999px;padding:5px 16px;cursor:pointer}
+.btn.main{background:var(--blue);border-color:var(--blue);color:#fff}
+.btn[aria-pressed="true"]{background:#fff4d1;border-color:var(--gold);font-weight:700}
+h3{font-size:14px;color:var(--muted);margin:10px 0 4px}
+h2{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:0}
+.chips span{background:#f1f3f6;border-radius:999px;padding:2px 12px;font-size:15px}
+footer{text-align:center;padding:10px}
+footer.muted{color:#fff}
+.btn.gold{background:#b8860b;border-color:#b8860b;color:#fff;font-weight:400}
+#share{background:#fff;color:#000}
+nav a:not(.logo){color:#000;font-weight:700}
+.oshi .chips span.c0{background:#3f6594;border:1px solid #3f6594;color:#fff}
+.oshi .chips span.c1{background:#984658;border:1px solid #984658;color:#fff}
+.oshi .chips span.c2{background:#4b775f;border:1px solid #4b775f;color:#fff}
+.oshi .chips span.c3{background:#755488;border:1px solid #755488;color:#fff}
+.oshi .chips span.c4{background:#9a6632;border:1px solid #9a6632;color:#fff}
+.oshi .chips span.c5{background:#367680;border:1px solid #367680;color:#fff}
+nav .logo{-webkit-text-stroke:.5px #000}
+body{background:#f08c2e}
+body::before{display:none}
+.card:not(:has(*))::after{content:"尚無貼文";color:#666}
+footer.muted{color:#222}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+h2{margin:0}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="index.html">Frei aber einsam</a>
+  <a href="index.html">首頁</a><a href="contact.html">聯絡我</a><a href="posts.html">精選貼文</a>
+</nav>
+
+<main class="wrap">
+  <div class="card"><h2>精選貼文</h2></div>
+  <div class="tabs"><button class="btn" data-tab="c0" aria-pressed="true">美食</button><button class="btn" data-tab="c1" aria-pressed="false">攝影</button><button class="btn" data-tab="c2" aria-pressed="false">推活</button><button class="btn" data-tab="c3" aria-pressed="false">其他</button></div>
+
+  <!-- ===== 美食 ===== -->
+  <section id="c0">
+    <div class="card">
+      <!-- 在這裡貼上「美食」的 Threads 或 IG 嵌入碼（一張卡片放一則） -->
+    </div>
+  </section>
+
+  <!-- ===== 攝影 ===== -->
+  <section id="c1" hidden>
+    <div class="card">
+      <!-- 在這裡貼上「攝影」的 Threads 或 IG 嵌入碼（一張卡片放一則） -->
+    </div>
+  </section>
+
+  <!-- ===== 推活 ===== -->
+  <section id="c2" hidden>
+    <div class="card">
+      <!-- 在這裡貼上「推活」的 Threads 或 IG 嵌入碼（一張卡片放一則） -->
+    </div>
+  </section>
+
+  <!-- ===== 其他 ===== -->
+  <section id="c3" hidden>
+    <div class="card">
+      <!-- 在這裡貼上「其他」的 Threads 或 IG 嵌入碼（一張卡片放一則） -->
+    </div>
+  </section>
+
+  <footer class="muted">Copyright© 劉軒朗</footer>
+</main>
+<script>
+document.querySelectorAll("[data-tab]").forEach(tab => tab.onclick = () => {
+  document.querySelectorAll("[data-tab]").forEach(t => {
+    t.setAttribute("aria-pressed", t === tab);
+    document.getElementById(t.dataset.tab).hidden = t !== tab;
+  });
+  if (window.instgrm) instgrm.Embeds.process();
+});
+</script>
+<script async src="https://www.threads.com/embed.js"></script>
+<script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
