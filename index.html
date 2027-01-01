@@ -67,10 +67,6 @@ main>:nth-child(1){--d:2.2s}main>:nth-child(2){--d:2.35s}main>:nth-child(3){--d:
 @keyframes jelly{0%,100%{transform:scale(1)}20%{transform:scale(1.18,.82)}40%{transform:scale(.88,1.12)}60%{transform:scale(1.07,.94)}80%{transform:scale(.97,1.03)}}
 @media (prefers-reduced-motion:reduce){.chips a>span{animation:none!important;transition:none}}
 </style>
-<script>
-// 同一次瀏覽只播放一次開場
-try { if (sessionStorage.getItem("intro")) document.documentElement.className = "seen"; else sessionStorage.setItem("intro", "1"); } catch (e) {}
-</script>
 </head>
 <body>
 <div id="intro" aria-hidden="true" onclick="document.documentElement.className='seen'"><b>Frei aber einsam</b><i></i><small>自由但孤獨</small></div>
