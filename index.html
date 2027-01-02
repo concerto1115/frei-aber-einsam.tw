@@ -86,39 +86,31 @@ nav .logo{padding:0 4px;animation:rewrite 20s linear infinite}
 .profile .avatar{display:block;position:relative;margin-top:-82px}
 .tailo{font-size:15px;letter-spacing:.2em;margin-left:8px;color:#777;font-weight:400}
 h2 .sub{display:block;font-size:12.5px;font-family:'Huninn','jf-openhuninn','Yuanti TC',sans-serif;letter-spacing:.2em;font-weight:400;color:#777}
-/* 現代紀念車票 */
-.mt{width:100%;margin-bottom:16px;padding:20px 22px;border-radius:22px;color:#fff;background:#003a6c;font-family:'Inter','Helvetica Neue',Arial,sans-serif;line-height:1.35;box-shadow:0 10px 24px rgba(0,0,0,.3)}
-.mt-top{display:flex;justify-content:space-between;gap:8px;font-size:11px;letter-spacing:.22em;text-transform:uppercase;opacity:.8}
-.mt-route{display:flex;align-items:center;gap:12px;margin:18px 0}
-.mt-route div{display:flex;flex-direction:column}
-.mt-route div:last-child{align-items:flex-end}
-.mt-route b{font-size:clamp(23px,7vw,40px);font-weight:800;letter-spacing:-.02em}
-.mt-route span{font-size:16px;opacity:.85}
-.mt-route i{flex:1;height:2px;min-width:20px;background:linear-gradient(90deg,transparent,#fff);position:relative}
-.mt-route i::after{content:"";position:absolute;right:0;top:-4px;width:10px;height:10px;border-radius:50%;background:#fff}
-.mt-grid{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px 18px;padding:14px 16px;border-radius:14px;background:rgba(255,255,255,.14)}
-.mt-grid span{display:block;font-size:10px;letter-spacing:.18em;text-transform:uppercase;opacity:.75}
-.mt-grid b{font-size:17px}
-.mt .mt-note{margin:12px 0 0;font-size:11px;opacity:.75;text-align:center}
 .mt{border-top:6px solid #d8a92c}
 .mt-top,.mt-grid span{color:#e9c66b;opacity:1}
 .mt-route i{background:#d8a92c}
 .mt-route i::after{background:#d8a92c}
 .mt-grid{background:rgba(0,0,0,.2)}
-/* 車票白底版 */
-.mt{position:relative;background:#fff;color:#003a6c;border-top:none;border-left:10px solid #003a6c}
-.mt-top,.mt-grid span{color:#8a6508}
-.mt-route i,.mt-route i::after{background:#d8a92c}
-.mt-grid{background:none;border-radius:0;padding:14px 0 12px;border-top:2px dashed #cfd4da;border-bottom:2px dashed #cfd4da}
-.mt .mt-note{color:#666;opacity:1}
 .chips a>span{font-family:'Cactus Classical Serif','Noto Serif TC',serif;font-weight:400;letter-spacing:.03em}
 h2 .sub{margin-top:-6px}
+main .chips span,main .chips a>span{font-family:'Cactus Classical Serif','Noto Serif TC',serif;font-weight:400}
+/* 日式車票 */
+.jp{width:100%;margin-bottom:16px;padding:14px 18px 10px;color:#1c1c1c;line-height:1.5;border-radius:10px;font-family:'Courier Prime','Courier New',monospace;font-weight:700;
+  background:repeating-linear-gradient(45deg,transparent 0 9px,rgba(40,130,110,.09) 9px 11px),repeating-linear-gradient(-45deg,transparent 0 9px,rgba(40,130,110,.09) 9px 11px),#d9eee4;box-shadow:0 4px 12px rgba(0,0,0,.25)}
+.jp p{margin:0}
+.jp-title{font-size:15px;text-align:center;letter-spacing:.06em}
+.jp-route{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:8px 0}
+.jp-route b{font-size:clamp(22px,7vw,40px)}
+.jp-route i{font-style:normal;font-size:28px}
+.jp-line{font-size:clamp(13px,3.6vw,17px)}
+.jp-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px;margin-top:10px;font-size:11px;font-weight:400}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;800&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
 </head>
 <body>
 <div id="intro" aria-hidden="true" onclick="document.documentElement.className='seen'"><b>Frei aber einsam</b><i></i><small>自由但孤獨</small></div>
@@ -168,15 +160,13 @@ h2 .sub{margin-top:-6px}
     <h3>單簧管</h3><p class="chips"><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Karl Leister</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Sabine Meyer</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Paul Meyer</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Nicolas Baldeyrou</span></p><h3>小提琴</h3><p class="chips"><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">David Oistrakh</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Jascha Heifetz</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Arthur Grumiaux</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Anne-Sophie Mutter</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Augustin Dumay</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Viktoria Mullova</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Nathan Milstein</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Henryk Szeryng</span></p><h3>鋼琴</h3><p class="chips"><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Arthur Rubinstein</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Vladimir Horowitz</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Walter Gieseking</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Claudio Arrau</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Arturo Benedetti Michelangeli</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Sviatoslav Richter</span></p><h3>雙簧管</h3><p class="chips"><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Hansjörg Schellenberger</span></p><h3>指揮家</h3><p class="chips"><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Herbert von Karajan</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Claudio Abbado</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Carlos Kleiber</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Carlo Maria Giulini</span><span style="background:#f1e3d6;border:1px solid #d3b69c;color:#4a2d18">Sir Neville Marriner</span></p>
   </section>
   <section class="tk-wrap">
-    <div class="mt" lang="en">
-      <div class="mt-top"><span>High Speed Rail</span><span>Souvenir Ticket</span></div>
-      <div class="mt-route">
-        <div><b>Taoyuan</b><span>11:15</span></div><i aria-hidden="true"></i><div><b>Kaohsiung</b><span>12:39</span></div>
-      </div>
-      <div class="mt-grid">
-        <div><span>Date</span><b>15 Nov 2027</b></div><div><span>Train</span><b>1115</b></div><div><span>Car</span><b>11</b></div><div><span>Seat</span><b>15A</b></div><div><span>Passenger</span><b lang="nan-Latn">A-lóng</b></div>
-      </div>
-      <p class="mt-note">Single · Souvenir only · Not valid for travel</p>
+    <div class="jp" lang="en">
+      <p class="jp-title">Super Express &amp; Fare Ticket</p>
+      <div class="jp-route"><b>Taoyuan</b><i aria-hidden="true">→</i><b>Kaohsiung</b></div>
+      <p class="jp-line">15 Nov 2027 (11:15 dep. → 12:39 arr.)</p>
+      <p class="jp-line">Train No.1115　Car 11　Seat 15-A</p>
+      <p class="jp-line">Passenger: <span lang="nan-Latn">A-lóng</span></p>
+      <div class="jp-foot"><span>No. 1115-2027</span><span>Souvenir only · Not valid for travel</span></div>
     </div>
   </section>
 
