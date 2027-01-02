@@ -125,6 +125,8 @@ main>section:first-of-type .chips span{background:#fff;border:1px solid #ddcfa6;
 .flag-text{padding-right:96px}
 @media (max-width:480px){.flag-text{padding-right:66px}}
 .cloth img[hidden]{display:none}
+.nail{position:absolute;left:50%;top:-18px;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;z-index:2;background:radial-gradient(circle at 35% 35%,#f2f2f2,#8b8f96 55%,#43464d);box-shadow:1px 2px 2px rgba(0,0,0,.45)}
+.hang .cloth{margin-top:-4px}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
@@ -144,7 +146,7 @@ main>section:first-of-type .chips span{background:#fff;border:1px solid #ddcfa6;
   <header class="card profile">
     <div class="cover"></div>
     <div class="info">
-      <figure class="hang">
+      <figure class="hang"><i class="nail" aria-hidden="true"></i>
         <div class="cloth"><span>flag.png</span><img id="flagimg" alt="掛旗" src="flag.png" onerror="this.hidden=true" onload="this.hidden=false"></div>
       </figure>
       <script>document.getElementById("flagimg").src = "flag.png?v=" + Date.now(); // 換圖後不受快取影響</script>
