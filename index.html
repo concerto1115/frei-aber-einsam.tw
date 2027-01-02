@@ -127,6 +127,18 @@ main>section:first-of-type .chips span{background:#fff;border:1px solid #ddcfa6;
 .cloth img[hidden]{display:none}
 .nail{position:absolute;left:50%;top:-18px;width:9px;height:9px;margin-left:-4.5px;border-radius:50%;z-index:2;background:radial-gradient(circle at 35% 35%,#f2f2f2,#8b8f96 55%,#43464d);box-shadow:1px 2px 2px rgba(0,0,0,.45)}
 .hang .cloth{margin-top:-4px}
+/* 動漫掛軸樣式 */
+.hang{transform-origin:50% -26px}
+.hang::after{display:none}
+.hang::before{top:-24px;left:4px;right:4px;height:24px;border:0;border-radius:0;background:#3a3a40;
+  clip-path:polygon(0 100%,50% 0,100% 100%,calc(100% - 3px) 100%,50% 2px,3px 100%)}
+.nail{top:-29px}
+.hang .cloth{margin:0;border:solid #fff;border-width:3px 2px;background:#eee}
+.rod{display:block;position:relative;height:7px;margin:0 -5px;border-radius:2px;z-index:1;background:linear-gradient(#777,#222 60%,#111);box-shadow:0 2px 3px rgba(0,0,0,.3)}
+.rod::before,.rod::after{content:"";position:absolute;top:-2px;width:5px;height:11px;border-radius:2px;background:linear-gradient(#f4f4f4,#9a9da3)}
+.rod::before{left:-3px}
+.rod::after{right:-3px}
+.rod.top{margin-top:-3px}
 </style>
 <link href="https://fonts.googleapis.com/css2?family=Nothing+You+Could+Do&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/css2?family=Cactus+Classical+Serif&display=swap" rel="stylesheet">
@@ -146,9 +158,9 @@ main>section:first-of-type .chips span{background:#fff;border:1px solid #ddcfa6;
   <header class="card profile">
     <div class="cover"></div>
     <div class="info">
-      <figure class="hang"><i class="nail" aria-hidden="true"></i>
+      <figure class="hang"><i class="nail" aria-hidden="true"></i><i class="rod top" aria-hidden="true"></i>
         <div class="cloth"><span>flag.png</span><img id="flagimg" alt="掛旗" src="flag.png" onerror="this.hidden=true" onload="this.hidden=false"></div>
-      </figure>
+      <i class="rod bottom" aria-hidden="true"></i></figure>
       <script>document.getElementById("flagimg").src = "flag.png?v=" + Date.now(); // 換圖後不受快取影響</script>
       <img class="avatar" src="psn.png" alt="阿朗的個人照">
       <div class="flag-row">
